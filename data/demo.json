@@ -1,0 +1,186 @@
+{
+  "name": "FloorSync demonstration workshop",
+  "machines": [
+    "Cutting",
+    "Milling",
+    "Assembly",
+    "Inspection"
+  ],
+  "jobs": [
+    {
+      "id": "J-101",
+      "release_time": 0,
+      "due_time": 22,
+      "priority": 4,
+      "operations": [
+        {
+          "id": "J101-CUT",
+          "machine_id": "Cutting",
+          "duration": 4,
+          "sequence": 0
+        },
+        {
+          "id": "J101-MILL",
+          "machine_id": "Milling",
+          "duration": 6,
+          "sequence": 1
+        },
+        {
+          "id": "J101-ASSEMBLE",
+          "machine_id": "Assembly",
+          "duration": 5,
+          "sequence": 2
+        },
+        {
+          "id": "J101-INSPECT",
+          "machine_id": "Inspection",
+          "duration": 2,
+          "sequence": 3
+        }
+      ]
+    },
+    {
+      "id": "J-102",
+      "release_time": 0,
+      "due_time": 18,
+      "priority": 5,
+      "operations": [
+        {
+          "id": "J102-MILL",
+          "machine_id": "Milling",
+          "duration": 3,
+          "sequence": 0
+        },
+        {
+          "id": "J102-CUT",
+          "machine_id": "Cutting",
+          "duration": 5,
+          "sequence": 1
+        },
+        {
+          "id": "J102-INSPECT",
+          "machine_id": "Inspection",
+          "duration": 2,
+          "sequence": 2
+        }
+      ]
+    },
+    {
+      "id": "J-103",
+      "release_time": 2,
+      "due_time": 28,
+      "priority": 2,
+      "operations": [
+        {
+          "id": "J103-CUT",
+          "machine_id": "Cutting",
+          "duration": 6,
+          "sequence": 0
+        },
+        {
+          "id": "J103-ASSEMBLE",
+          "machine_id": "Assembly",
+          "duration": 7,
+          "sequence": 1
+        },
+        {
+          "id": "J103-INSPECT",
+          "machine_id": "Inspection",
+          "duration": 3,
+          "sequence": 2
+        }
+      ]
+    },
+    {
+      "id": "J-104",
+      "release_time": 3,
+      "due_time": 24,
+      "priority": 3,
+      "operations": [
+        {
+          "id": "J104-MILL",
+          "machine_id": "Milling",
+          "duration": 7,
+          "sequence": 0
+        },
+        {
+          "id": "J104-ASSEMBLE",
+          "machine_id": "Assembly",
+          "duration": 4,
+          "sequence": 1
+        },
+        {
+          "id": "J104-INSPECT",
+          "machine_id": "Inspection",
+          "duration": 2,
+          "sequence": 2
+        }
+      ]
+    },
+    {
+      "id": "J-105",
+      "release_time": 5,
+      "due_time": 34,
+      "priority": 1,
+      "operations": [
+        {
+          "id": "J105-CUT",
+          "machine_id": "Cutting",
+          "duration": 3,
+          "sequence": 0
+        },
+        {
+          "id": "J105-MILL",
+          "machine_id": "Milling",
+          "duration": 5,
+          "sequence": 1
+        },
+        {
+          "id": "J105-ASSEMBLE",
+          "machine_id": "Assembly",
+          "duration": 6,
+          "sequence": 2
+        },
+        {
+          "id": "J105-INSPECT",
+          "machine_id": "Inspection",
+          "duration": 2,
+          "sequence": 3
+        }
+      ]
+    },
+    {
+      "id": "J-106",
+      "release_time": 6,
+      "due_time": 30,
+      "priority": 4,
+      "operations": [
+        {
+          "id": "J106-MILL",
+          "machine_id": "Milling",
+          "duration": 4,
+          "sequence": 0
+        },
+        {
+          "id": "J106-CUT",
+          "machine_id": "Cutting",
+          "duration": 4,
+          "sequence": 1
+        },
+        {
+          "id": "J106-ASSEMBLE",
+          "machine_id": "Assembly",
+          "duration": 3,
+          "sequence": 2
+        },
+        {
+          "id": "J106-INSPECT",
+          "machine_id": "Inspection",
+          "duration": 2,
+          "sequence": 3
+        }
+      ]
+    }
+  ],
+  "downtimes": []
+}
