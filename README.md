@@ -9,6 +9,12 @@ downtime-aware replanning.
 > selection. It is not an official DECO7381 team submission and does not claim
 > endorsement by The University of Queensland, the course or an industry partner.
 
+## Reviewer walkthrough
+
+[Constraint tests](tests/test_scheduler.py) · [Architecture](docs/ARCHITECTURE.md) · [Measured comparison](docs/reviewer-guide.md)
+
+A compact example of Python domain modelling, input validation, testable scheduling rules and communicating operational trade-offs. This is fixed-machine job-shop scheduling; it does not implement the alternative-machine choices of the separate FloorSync flexible job-shop team project.
+
 ## What it demonstrates
 
 The prototype turns a validated workshop scenario into a feasible, non-preemptive
