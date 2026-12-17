@@ -1,7 +1,12 @@
 # Job-Shop Scheduling Feasibility Lab
 
-Minimal proof-of-concept for job-shop scheduling, duration-risk simulation and
-downtime-aware replanning.
+**A printer is down. Which pickups are at risk?** Change the delay, compare job order and download two plans. This fictional example runs on your phone without credentials.
+
+[**Try the workshop planner →**](https://salman-chowdhury.github.io/portfolio/workshop/) · [Code and sample output](showcase/) · [Python vs JavaScript checks](tests/test_browser_parity.py)
+
+![The fictional shop with a 60-minute printer delay. Two of five jobs meet pickup in booking order and five meet it in earliest-pickup order.](docs/workshop.jpg)
+
+The underlying Python project models fixed-machine scheduling, downtime and duration risk. The browser version covers a smaller print-shop scenario. Independent checks compare 364 schedules against the Python reference. See [assumptions, reproduction and limits](showcase/README.md).
 
 > **Independent prototype**
 >
